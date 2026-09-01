@@ -1,0 +1,424 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="1975" viewBox="0 0 1760 1975">
+<defs>
+<marker id="aC00000" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C00000"/></marker>
+<marker id="sC00000" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#C00000"/></marker>
+<marker id="aBF8F00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#BF8F00"/></marker>
+<marker id="sBF8F00" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#BF8F00"/></marker>
+<marker id="a7F7F7F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7F7F7F"/></marker>
+<marker id="s7F7F7F" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 10 0 L 0 5 L 10 10 z" fill="#7F7F7F"/></marker>
+</defs>
+<rect width="1760" height="1975" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1760" height="66" fill="#1F3864"/>
+<text x="34" y="32" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#FFFFFF" text-anchor="start" font-weight="bold" font-style="normal">ADAN PROPERTY SOLUTIONS LLC</text>
+<text x="34" y="53" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#C7D3E8" text-anchor="start" font-weight="normal" font-style="normal">Level 1 Data Flow Diagram  |  Consumer Outreach and Contract Execution</text>
+<text x="1726" y="30" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#C7D3E8" text-anchor="end" font-weight="bold" font-style="normal">Figure 2  |  Version 1.0</text>
+<text x="1726" y="50" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#C7D3E8" text-anchor="end" font-weight="normal" font-style="normal">NIST CSF 2.0 ID.AM-03  |  August 29, 2026</text>
+<text x="34" y="96" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959" text-anchor="start" font-weight="normal" font-style="italic">Trust boundaries are shown as dashed purple frames. Flows crossing a boundary are the points where data leaves the control of one party and enters another.</text>
+<rect x="280" y="140" width="430" height="740" rx="8" fill="none" stroke="#7030A0" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="294" y="129" width="162.79999999999998" height="22" rx="4" fill="#7030A0"/>
+<text x="375.4" y="144" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">TB-1  OPERATOR ENDPOINT</text>
+<text x="698" y="870" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#7030A0" text-anchor="end" font-weight="normal" font-style="italic">Full-disk encryption, biometric unlock, 5-min lock, remote wipe</text>
+<rect x="790" y="140" width="580" height="490" rx="8" fill="none" stroke="#7030A0" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="804" y="129" width="129.8" height="22" rx="4" fill="#7030A0"/>
+<text x="868.9" y="144" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">TB-2  VENDOR CLOUD</text>
+<text x="1358" y="620" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#7030A0" text-anchor="end" font-weight="normal" font-style="italic">No audit rights held</text>
+<rect x="1400" y="620" width="220" height="110" rx="8" fill="none" stroke="#7030A0" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="1414" y="609" width="149.6" height="22" rx="4" fill="#7030A0"/>
+<text x="1488.8" y="624" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">TB-3  CONTRACTOR BYOD</text>
+<rect x="815" y="190" width="490" height="190" rx="6" fill="#F7F9FC" stroke="#2F5597" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="823" y="205" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">T-01  CRM Platform (CRM and automation)</text>
+<rect x="40" y="175" width="200" height="60" rx="2" fill="#F2F2F2" stroke="#808080" stroke-width="1.8" stroke-dasharray="0"/>
+<text x="54" y="194" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959" text-anchor="start" font-weight="bold" font-style="normal">T-04</text>
+<rect x="215" y="182" width="17" height="15" rx="3" fill="#BF8F00"/>
+<text x="223.5" y="193.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">C</text>
+<text x="140.0" y="212" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">Property Data Provider</text>
+<rect x="40" y="265" width="200" height="60" rx="2" fill="#F2F2F2" stroke="#808080" stroke-width="1.8" stroke-dasharray="0"/>
+<text x="54" y="284" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959" text-anchor="start" font-weight="bold" font-style="normal">T-03</text>
+<rect x="215" y="272" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="223.5" y="283.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="140.0" y="302" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">Skip Trace Provider</text>
+<rect x="40" y="405" width="200" height="60" rx="2" fill="#F2F2F2" stroke="#808080" stroke-width="1.8" stroke-dasharray="0"/>
+<text x="54" y="424" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959" text-anchor="start" font-weight="bold" font-style="normal">T-05</text>
+<rect x="215" y="412" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="223.5" y="423.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="140.0" y="442" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">DNC Compliance Provider (DNC</text>
+<text x="140.0" y="455" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">scrub service)</text>
+<rect x="305" y="190" width="380" height="55" rx="10" fill="#DEEBF7" stroke="#2F5597" stroke-width="1.8"/>
+<text x="319" y="209" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">P1</text>
+<text x="495.0" y="227" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">Ingest and normalize</text>
+<rect x="305" y="265" width="380" height="55" rx="2" fill="#E2EFDA" stroke="#548235" stroke-width="1.8"/>
+<rect x="305" y="265" width="7" height="55" fill="#548235"/>
+<text x="326" y="284" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#548235" text-anchor="start" font-weight="bold" font-style="normal">D-01</text>
+<rect x="660" y="272" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="668.5" y="283.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="495.0" y="302" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">Raw skip-traced records (approx. 29,000)</text>
+<rect x="305" y="340" width="380" height="55" rx="10" fill="#DEEBF7" stroke="#2F5597" stroke-width="1.8"/>
+<text x="319" y="359" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">P2</text>
+<text x="495.0" y="377" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">Deduplicate</text>
+<rect x="305" y="415" width="380" height="55" rx="10" fill="#DEEBF7" stroke="#2F5597" stroke-width="1.8"/>
+<text x="319" y="434" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">P3</text>
+<text x="495.0" y="452" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">DNC scrub orchestration</text>
+<rect x="305" y="490" width="380" height="55" rx="2" fill="#E2EFDA" stroke="#548235" stroke-width="1.8"/>
+<rect x="305" y="490" width="7" height="55" fill="#548235"/>
+<text x="326" y="509" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#548235" text-anchor="start" font-weight="bold" font-style="normal">D-03</text>
+<rect x="660" y="497" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="668.5" y="508.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="495.0" y="527" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">Processed and scrubbed outreach database</text>
+<rect x="305" y="565" width="380" height="55" rx="2" fill="#E2EFDA" stroke="#548235" stroke-width="1.8"/>
+<rect x="305" y="565" width="7" height="55" fill="#548235"/>
+<text x="326" y="584" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#548235" text-anchor="start" font-weight="bold" font-style="normal">D-11</text>
+<rect x="660" y="572" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="668.5" y="583.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="495.0" y="602" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">Credential store (.env)</text>
+<rect x="305" y="640" width="380" height="55" rx="10" fill="#DEEBF7" stroke="#2F5597" stroke-width="1.8"/>
+<text x="319" y="659" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">P4</text>
+<text x="495.0" y="677" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">KPI tracker</text>
+<rect x="305" y="715" width="380" height="55" rx="2" fill="#E2EFDA" stroke="#548235" stroke-width="1.8"/>
+<rect x="305" y="715" width="7" height="55" fill="#548235"/>
+<text x="326" y="734" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#548235" text-anchor="start" font-weight="bold" font-style="normal">D-06</text>
+<rect x="660" y="722" width="17" height="15" rx="3" fill="#BF8F00"/>
+<text x="668.5" y="733.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">C</text>
+<text x="495.0" y="752" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">KPI and reporting output</text>
+<rect x="305" y="790" width="380" height="55" rx="2" fill="#E2EFDA" stroke="#548235" stroke-width="1.8"/>
+<rect x="305" y="790" width="7" height="55" fill="#548235"/>
+<text x="326" y="809" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#548235" text-anchor="start" font-weight="bold" font-style="normal">D-09</text>
+<rect x="660" y="797" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="668.5" y="808.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="495.0" y="827" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">Executed contracts, HUDs, entity documents</text>
+<rect x="835" y="225" width="470" height="55" rx="10" fill="#DEEBF7" stroke="#2F5597" stroke-width="1.8"/>
+<text x="849" y="244" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">P5</text>
+<text x="1070.0" y="262" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">Automation and opt-out enforcement workflows</text>
+<rect x="835" y="300" width="145" height="55" rx="2" fill="#E2EFDA" stroke="#548235" stroke-width="1.8"/>
+<rect x="835" y="300" width="7" height="55" fill="#548235"/>
+<text x="856" y="319" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#548235" text-anchor="start" font-weight="bold" font-style="normal">D-04</text>
+<rect x="955" y="307" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="963.5" y="318.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="907.5" y="337" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">Opt-out suppression</text>
+<rect x="997" y="300" width="145" height="55" rx="2" fill="#E2EFDA" stroke="#548235" stroke-width="1.8"/>
+<rect x="997" y="300" width="7" height="55" fill="#548235"/>
+<text x="1018" y="319" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#548235" text-anchor="start" font-weight="bold" font-style="normal">D-05</text>
+<rect x="1117" y="307" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="1125.5" y="318.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="1069.5" y="337" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">Conversation history</text>
+<rect x="1159" y="300" width="146" height="55" rx="2" fill="#E2EFDA" stroke="#548235" stroke-width="1.8"/>
+<rect x="1159" y="300" width="7" height="55" fill="#548235"/>
+<text x="1180" y="319" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#548235" text-anchor="start" font-weight="bold" font-style="normal">D-03b</text>
+<rect x="1280" y="307" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="1288.5" y="318.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="1232.0" y="337" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">CRM contact records</text>
+<rect x="835" y="430" width="470" height="60" rx="2" fill="#F2F2F2" stroke="#808080" stroke-width="1.8" stroke-dasharray="0"/>
+<text x="849" y="449" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959" text-anchor="start" font-weight="bold" font-style="normal">T-02</text>
+<rect x="1280" y="437" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="1288.5" y="448.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="1070.0" y="467" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">SMS Provider | 7 numbers, A2P 10DLC registered</text>
+<rect x="835" y="530" width="225" height="55" rx="2" fill="#F2F2F2" stroke="#808080" stroke-width="1.8" stroke-dasharray="0"/>
+<text x="849" y="549" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959" text-anchor="start" font-weight="bold" font-style="normal">T-10</text>
+<rect x="1035" y="537" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="1043.5" y="548.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="947.5" y="567" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">E-Signature Platform</text>
+<rect x="1080" y="530" width="225" height="55" rx="2" fill="#F2F2F2" stroke="#808080" stroke-width="1.8" stroke-dasharray="0"/>
+<text x="1094" y="549" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959" text-anchor="start" font-weight="bold" font-style="normal">T-08</text>
+<rect x="1280" y="537" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="1288.5" y="548.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="1192.5" y="567" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">Backup Provider (end-to-end encryption, end-to-end</text>
+<text x="1192.5" y="580" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">encrypted)</text>
+<rect x="1400" y="420" width="220" height="70" rx="2" fill="#F2F2F2" stroke="#808080" stroke-width="1.8" stroke-dasharray="0"/>
+<text x="1414" y="439" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959" text-anchor="start" font-weight="bold" font-style="normal">E-01</text>
+<rect x="1595" y="427" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="1603.5" y="438.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="1510.0" y="457" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">Consumers and property owners</text>
+<rect x="1415" y="650" width="190" height="55" rx="2" fill="#F2F2F2" stroke="#808080" stroke-width="1.8" stroke-dasharray="0"/>
+<text x="1429" y="669" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959" text-anchor="start" font-weight="bold" font-style="normal">P-02</text>
+<rect x="1580" y="657" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="1588.5" y="668.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="1510.0" y="687" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="middle" font-weight="normal" font-style="normal">Apprentice workstation</text>
+<path d="M 240 205 L 272 205 L 272 210 L 305 210" fill="none" stroke="#BF8F00" stroke-width="2" marker-end="url(#aBF8F00)" stroke-linejoin="round"/>
+<rect x="249.7" y="167" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#BF8F00" stroke-width="1"/>
+<text x="268" y="179.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#BF8F00" text-anchor="middle" font-weight="bold" font-style="normal">F-01</text>
+<path d="M 240 295 L 272 295 L 272 228 L 305 228" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="249.7" y="251" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="268" y="263.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-02</text>
+<path d="M 495 245 L 495 265" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="541.7" y="250" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="560" y="262.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-03</text>
+<path d="M 495 320 L 495 340" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="541.7" y="325" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="560" y="337.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-04</text>
+<path d="M 495 395 L 495 415" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="541.7" y="400" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="560" y="412.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-05</text>
+<path d="M 305 435 L 240 435" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" marker-start="url(#sC00000)" stroke-linejoin="round"/>
+<rect x="253.7" y="404" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="272" y="416.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-06</text>
+<path d="M 495 470 L 495 490" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="541.7" y="475" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="560" y="487.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-07</text>
+<path d="M 495 620 L 495 640" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="541.7" y="625" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="560" y="637.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-08</text>
+<path d="M 495 695 L 495 715" fill="none" stroke="#BF8F00" stroke-width="2" marker-end="url(#aBF8F00)" stroke-linejoin="round"/>
+<rect x="541.7" y="700" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#BF8F00" stroke-width="1"/>
+<text x="560" y="712.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#BF8F00" text-anchor="middle" font-weight="bold" font-style="normal">F-18</text>
+<path d="M 685 517 L 728 517 L 728 252 L 835 252" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="741.7" y="235" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="760" y="247.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-09</text>
+<path d="M 907 280 L 907 300" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" marker-start="url(#sC00000)" stroke-linejoin="round"/>
+<rect x="859.7" y="285" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="878" y="297.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-12</text>
+<path d="M 1069 280 L 1069 300" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="1021.7" y="285" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="1040" y="297.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-11</text>
+<path d="M 1232 280 L 1232 300" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="1184.7" y="285" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="1203" y="297.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-10</text>
+<path d="M 1000 380 L 1000 430" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="943.7" y="399" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="962" y="411.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-13</text>
+<path d="M 1140 430 L 1140 380" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="1161.7" y="399" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="1180" y="411.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-16</text>
+<path d="M 1305 445 L 1400 445" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="1333.7" y="425" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="1352" y="437.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-14</text>
+<path d="M 1400 470 L 1305 470" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="1333.7" y="481" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="1352" y="493.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-15</text>
+<path d="M 835 470 L 748 470 L 748 667 L 685 667" fill="none" stroke="#BF8F00" stroke-width="2" marker-end="url(#aBF8F00)" stroke-linejoin="round"/>
+<rect x="729.7" y="589" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#BF8F00" stroke-width="1"/>
+<text x="748" y="601.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#BF8F00" text-anchor="middle" font-weight="bold" font-style="normal">F-17</text>
+<path d="M 835 557 L 768 557 L 768 805 L 685 805" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="749.7" y="719" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="768" y="731.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-20</text>
+<path d="M 685 830 L 1245 830 L 1245 585" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="941.7" y="813" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="960" y="825.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-19</text>
+<path d="M 1415 663 L 1385 663 L 1385 265 L 1305 265" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="1366.7" y="559" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="1385" y="571.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-21</text>
+<path d="M 1620 455 L 1668 455 L 1668 878 L 947 878 L 947 585" fill="none" stroke="#C00000" stroke-width="2" marker-end="url(#aC00000)" stroke-linejoin="round"/>
+<rect x="1281.7" y="861" width="36.6" height="17" rx="3" fill="#FFFFFF" stroke="#C00000" stroke-width="1"/>
+<text x="1300" y="873.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#C00000" text-anchor="middle" font-weight="bold" font-style="normal">F-22</text>
+<rect x="40" y="905" width="1680" height="196" rx="6" fill="#FAFBFD" stroke="#BFBFBF"/>
+<text x="58" y="931" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#1F3864" text-anchor="start" font-weight="bold" font-style="normal">DIAGRAM KEY</text>
+<rect x="58" y="947" width="86" height="34" rx="9" fill="#DEEBF7" stroke="#2F5597" stroke-width="1.8"/>
+<text x="160" y="968" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Process (transforms data)</text>
+<rect x="58" y="993" width="86" height="34" rx="2" fill="#E2EFDA" stroke="#548235" stroke-width="1.8"/>
+<rect x="58" y="993" width="7" height="34" fill="#548235"/>
+<text x="160" y="1014" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Data store (at rest)</text>
+<rect x="58" y="1039" width="86" height="34" rx="2" fill="#F2F2F2" stroke="#808080" stroke-width="1.8"/>
+<text x="160" y="1060" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">External entity or third-party service</text>
+<text x="430" y="931" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#1F3864" text-anchor="start" font-weight="bold" font-style="normal">DATA CLASSIFICATION</text>
+<rect x="430" y="949" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="438.5" y="960.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="458" y="961" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Restricted: regulated consumer PII, secrets, or legal evidence</text>
+<rect x="430" y="979" width="17" height="15" rx="3" fill="#BF8F00"/>
+<text x="438.5" y="990.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">C</text>
+<text x="458" y="991" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Confidential: internal business data</text>
+<rect x="430" y="1009" width="17" height="15" rx="3" fill="#7F7F7F"/>
+<text x="438.5" y="1020.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">I</text>
+<text x="458" y="1021" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Internal: operational material, no external harm</text>
+<rect x="430" y="1039" width="17" height="15" rx="3" fill="#7F7F7F"/>
+<text x="438.5" y="1050.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">P</text>
+<text x="458" y="1051" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Public: intended for unrestricted viewing</text>
+<text x="900" y="931" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#1F3864" text-anchor="start" font-weight="bold" font-style="normal">FLOW SENSITIVITY</text>
+<path d="M 900 955 L 966 955" stroke="#C00000" stroke-width="2.4" marker-end="url(#aC00000)"/>
+<text x="980" y="959" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Carries Restricted data</text>
+<path d="M 900 985 L 966 985" stroke="#BF8F00" stroke-width="2.4" marker-end="url(#aBF8F00)"/>
+<text x="980" y="989" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Carries Confidential data</text>
+<path d="M 900 1015 L 966 1015" stroke="#7F7F7F" stroke-width="2.4" marker-end="url(#a7F7F7F)"/>
+<text x="980" y="1019" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Carries Internal or Public data only</text>
+<text x="900" y="1057" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="start" font-weight="bold" font-style="normal">Trust boundary</text>
+<rect x="1010" y="1044" width="66" height="20" rx="4" fill="none" stroke="#7030A0" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="1090" y="1058" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">A control transition point: data leaves one party's control and enters another's.</text>
+<text x="1290" y="931" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#1F3864" text-anchor="start" font-weight="bold" font-style="normal">SCOPE NOTE</text>
+<text x="1290" y="957" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">SMTP-style SMTP paths, personal accounts, and non-business</text>
+<text x="1290" y="979" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">data are outside scope. D-03b is the vendor-side copy of D-03;</text>
+<text x="1290" y="1001" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">the two are separate custodial instances of the same record set.</text>
+<text x="1290" y="1023" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">Flow F-08 supplies credentials to P1, P3, and P4 at runtime.</text>
+<text x="40" y="1126" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#1F3864" text-anchor="start" font-weight="bold" font-style="normal">FLOW INVENTORY</text>
+<rect x="40" y="1140" width="1680" height="32" fill="#2F5597"/>
+<text x="48" y="1161" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold" font-style="normal">Flow</text>
+<text x="108" y="1161" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold" font-style="normal">Description</text>
+<text x="510" y="1161" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold" font-style="normal">Class.</text>
+<text x="572" y="1161" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold" font-style="normal">Method and protocol</text>
+<text x="768" y="1161" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold" font-style="normal">Boundary crossed</text>
+<text x="940" y="1161" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold" font-style="normal">Key control or identified gap</text>
+<rect x="40" y="1172" width="1680" height="33" fill="#FFFFFF" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1193" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-01</text>
+<text x="108" y="1193" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Property and owner records exported from Property Data Provider into ingest</text>
+<rect x="522" y="1181" width="17" height="15" rx="3" fill="#BF8F00"/>
+<text x="530.5" y="1192.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">C</text>
+<text x="572" y="1193" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">HTTPS download, CSV</text>
+<text x="768" y="1193" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">Vendor to TB-1</text>
+<text x="940" y="1193" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">TLS in transit; written to a Full-disk encryption-encrypted volume on arrival.</text>
+<rect x="40" y="1205" width="1680" height="33" fill="#F4F7FB" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1226" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-02</text>
+<text x="108" y="1226" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Skip-traced consumer PII delivered from Skip Trace Provider</text>
+<rect x="522" y="1214" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1225.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1226" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">HTTPS download, CSV</text>
+<text x="768" y="1226" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">Vendor to TB-1</text>
+<text x="940" y="1226" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Largest inbound PII flow. GAP: no documented vendor due diligence or data processing agreement.</text>
+<rect x="40" y="1238" width="1680" height="33" fill="#FFFFFF" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1259" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-03</text>
+<text x="108" y="1259" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Normalized raw records written to encrypted local storage</text>
+<rect x="522" y="1247" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1258.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1259" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Local filesystem write</text>
+<text x="768" y="1259" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">None</text>
+<text x="940" y="1259" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Full-disk encryption at rest. Retention policy of 12 months is enforced manually, not automatically.</text>
+<rect x="40" y="1271" width="1680" height="33" fill="#F4F7FB" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1292" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-04</text>
+<text x="108" y="1292" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Raw records read for deduplication</text>
+<rect x="522" y="1280" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1291.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1292" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Local filesystem read</text>
+<text x="768" y="1292" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">None</text>
+<text x="940" y="1292" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Runs entirely within the endpoint boundary. No network exposure.</text>
+<rect x="40" y="1304" width="1680" height="33" fill="#FFFFFF" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1325" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-05</text>
+<text x="108" y="1325" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Deduplicated record set passed to the DNC scrub stage</text>
+<rect x="522" y="1313" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1324.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1325" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">In-process</text>
+<text x="768" y="1325" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">None</text>
+<text x="940" y="1325" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">GAP: no version control on the pipeline, so a logic change here has no audit trail.</text>
+<rect x="40" y="1337" width="1680" height="33" fill="#F4F7FB" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1358" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-06</text>
+<text x="108" y="1358" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Phone numbers submitted for DNC scrub; scrub results returned</text>
+<rect x="522" y="1346" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1357.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1358" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">HTTPS API, bidirectional</text>
+<text x="768" y="1358" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">TB-1 to vendor</text>
+<text x="940" y="1358" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Primary TCPA control. GAP: no independent verification that the scrub executed successfully.</text>
+<rect x="40" y="1370" width="1680" height="33" fill="#FFFFFF" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1391" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-07</text>
+<text x="108" y="1391" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Scrubbed and compliant outreach list written to local storage</text>
+<rect x="522" y="1379" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1390.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1391" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Local filesystem write</text>
+<text x="768" y="1391" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">None</text>
+<text x="940" y="1391" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">This is the authoritative pre-upload record set. Integrity failure here creates direct TCPA exposure.</text>
+<rect x="40" y="1403" width="1680" height="33" fill="#F4F7FB" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1424" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-08</text>
+<text x="108" y="1424" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">API credentials loaded at runtime by P1, P3, and P4</text>
+<rect x="522" y="1412" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1423.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1424" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Local .env file read</text>
+<text x="768" y="1424" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">None</text>
+<text x="940" y="1424" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Secrets correctly externalized from source. GAP: no .gitignore coverage ahead of planned publication.</text>
+<rect x="40" y="1436" width="1680" height="33" fill="#FFFFFF" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1457" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-09</text>
+<text x="108" y="1457" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Contact records uploaded from the endpoint to the CRM platform</text>
+<rect x="522" y="1445" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1456.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1457" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">HTTPS REST API, TLS</text>
+<text x="768" y="1457" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">TB-1 to TB-2</text>
+<text x="940" y="1457" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Creates a second custodial copy of consumer PII under a contract with no audit rights.</text>
+<rect x="40" y="1469" width="1680" height="33" fill="#F4F7FB" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1490" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-10</text>
+<text x="108" y="1490" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Automation workflows write contact records to the vendor CRM store</text>
+<rect x="522" y="1478" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1489.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1490" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Vendor-internal</text>
+<text x="768" y="1490" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">Within TB-2</text>
+<text x="940" y="1490" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Vendor-managed. Company has no visibility into storage controls.</text>
+<rect x="40" y="1502" width="1680" height="33" fill="#FFFFFF" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1523" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-11</text>
+<text x="108" y="1523" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Message threads persisted as conversation history and consent evidence</text>
+<rect x="522" y="1511" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1522.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1523" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Vendor-internal</text>
+<text x="768" y="1523" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">Within TB-2</text>
+<text x="940" y="1523" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#C00000" text-anchor="start" font-weight="normal" font-style="normal">CRITICAL GAP: sole copy of TCPA consent evidence. No backup exists outside the vendor.</text>
+<rect x="40" y="1535" width="1680" height="33" fill="#F4F7FB" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1556" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-12</text>
+<text x="108" y="1556" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Opt-out written to permanent suppression; checked before each send</text>
+<rect x="522" y="1544" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1555.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1556" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Vendor-internal, bidirectional</text>
+<text x="768" y="1556" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">Within TB-2</text>
+<text x="940" y="1556" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#C00000" text-anchor="start" font-weight="normal" font-style="normal">CRITICAL GAP: automated and effective, but the suppression list has no independent backup or export.</text>
+<rect x="40" y="1568" width="1680" height="33" fill="#FFFFFF" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1589" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-13</text>
+<text x="108" y="1589" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Send request issued from the CRM workflow to the SMS provider</text>
+<rect x="522" y="1577" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1588.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1589" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">HTTPS REST API, TLS</text>
+<text x="768" y="1589" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">Within TB-2</text>
+<text x="940" y="1589" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">GAP: workflow definitions themselves have no export, change log, or backup.</text>
+<rect x="40" y="1601" width="1680" height="33" fill="#F4F7FB" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1622" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-14</text>
+<text x="108" y="1622" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">SMS delivered to consumers over the carrier network</text>
+<rect x="522" y="1610" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1621.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1622" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">SMS, A2P 10DLC registered</text>
+<text x="768" y="1622" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">TB-2 to public</text>
+<text x="940" y="1622" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Registered A2P brand and campaign approved after five documented carrier remediations.</text>
+<rect x="40" y="1634" width="1680" height="33" fill="#FFFFFF" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1655" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-15</text>
+<text x="108" y="1655" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Inbound consumer replies, including opt-out keywords</text>
+<rect x="522" y="1643" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1654.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1655" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">SMS inbound</text>
+<text x="768" y="1655" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">Public to TB-2</text>
+<text x="940" y="1655" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Opt-out keyword handling is automated end to end, with no manual step in the path.</text>
+<rect x="40" y="1667" width="1680" height="33" fill="#F4F7FB" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1688" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-16</text>
+<text x="108" y="1688" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Inbound message and delivery status returned to the CRM workflow</text>
+<rect x="522" y="1676" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1687.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1688" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">HTTPS webhook</text>
+<text x="768" y="1688" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">Within TB-2</text>
+<text x="940" y="1688" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Webhook endpoint authentication configuration not documented.</text>
+<rect x="40" y="1700" width="1680" height="33" fill="#FFFFFF" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1721" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-17</text>
+<text x="108" y="1721" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Usage, delivery, and cost metrics pulled from the SMS provider</text>
+<rect x="522" y="1709" width="17" height="15" rx="3" fill="#BF8F00"/>
+<text x="530.5" y="1720.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">C</text>
+<text x="572" y="1721" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">HTTPS REST API, TLS</text>
+<text x="768" y="1721" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">TB-2 to TB-1</text>
+<text x="940" y="1721" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Read-only. GAP: the script performing this pull exists on one machine with no offsite copy.</text>
+<rect x="40" y="1733" width="1680" height="33" fill="#F4F7FB" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1754" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-18</text>
+<text x="108" y="1754" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Reporting output written to local storage</text>
+<rect x="522" y="1742" width="17" height="15" rx="3" fill="#BF8F00"/>
+<text x="530.5" y="1753.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">C</text>
+<text x="572" y="1754" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Local filesystem write</text>
+<text x="768" y="1754" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">None</text>
+<text x="940" y="1754" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Regenerable from the provider API if lost, so availability impact is low.</text>
+<rect x="40" y="1766" width="1680" height="33" fill="#FFFFFF" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1787" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-19</text>
+<text x="108" y="1787" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Local Restricted and Confidential stores backed up to encrypted cloud</text>
+<rect x="522" y="1775" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1786.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1787" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Encrypted sync (end-to-end encryption)</text>
+<text x="768" y="1787" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">TB-1 to vendor</text>
+<text x="940" y="1787" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#548235" text-anchor="start" font-weight="normal" font-style="normal">STRENGTH: End-to-end encryption means the provider cannot read backup content. GAP: restore never tested.</text>
+<rect x="40" y="1799" width="1680" height="33" fill="#F4F7FB" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1820" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-20</text>
+<text x="108" y="1820" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Executed envelopes downloaded from E-Signature Platform to local storage</text>
+<rect x="522" y="1808" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1819.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1820" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">HTTPS download</text>
+<text x="768" y="1820" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">Vendor to TB-1</text>
+<text x="940" y="1820" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#548235" text-anchor="start" font-weight="normal" font-style="normal">STRENGTH: local copies mean the vendor is not sole custodian, unlike flows F-11 and F-12.</text>
+<rect x="40" y="1832" width="1680" height="33" fill="#FFFFFF" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1853" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-21</text>
+<text x="108" y="1853" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Apprentice accesses the CRM under a least-privilege sub-account</text>
+<rect x="522" y="1841" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1852.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1853" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">HTTPS, browser session</text>
+<text x="768" y="1853" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">TB-3 to TB-2</text>
+<text x="940" y="1853" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Scoped to contact names only. GAP: SMS second factor, no access review, no offboarding procedure.</text>
+<rect x="40" y="1865" width="1680" height="33" fill="#F4F7FB" stroke="#DDE3EC" stroke-width="0.8"/>
+<text x="48" y="1886" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#2F5597" text-anchor="start" font-weight="bold" font-style="normal">F-22</text>
+<text x="108" y="1886" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">Counterparties execute contracts through the signature platform</text>
+<rect x="522" y="1874" width="17" height="15" rx="3" fill="#C00000"/>
+<text x="530.5" y="1885.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-style="normal">R</text>
+<text x="572" y="1886" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#1A1A1A" text-anchor="start" font-weight="normal" font-style="normal">HTTPS, ESIGN certificate</text>
+<text x="768" y="1886" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">Public to TB-2</text>
+<text x="940" y="1886" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#548235" text-anchor="start" font-weight="normal" font-style="normal">STRENGTH: app-based TOTP protects the account; certificate of completion provides the audit trail.</text>
+<text x="40" y="1924" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#595959" text-anchor="start" font-weight="normal" font-style="italic">Boundary-crossing flows are the assessment's primary attack surface: F-02, F-06, F-09, F-14, F-15, F-17, F-19, F-20, F-21, and F-22. Ten of the twenty-two flows carry Restricted data across a control transition.</text>
+<text x="40" y="1946" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#595959" text-anchor="start" font-weight="normal" font-style="normal">Adan Property Solutions LLC  |  Confidential  |  Prepared by Mohsin Adan, Owner and System Administrator  |  Figure 2 of the Cybersecurity Risk Assessment, v1.0</text>
+</svg>
