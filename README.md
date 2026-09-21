@@ -95,12 +95,12 @@ Because of that sequence, every risk rating is traceable in three directions: to
 
 | Tier | Window | Effort | Status |
 |---|---|---|---|
-| P0 | To Sept 15, 2026 | 5 hrs | Open |
-| P1 | Sept 16 to Oct 4, 2026 | 14 hrs | Open |
+| P0 | To Sept 15, 2026 | 5 hrs | Closed |
+| P1 | Sept 16 to Oct 4, 2026 | 14 hrs | Closed |
 | P2 | Oct 5 to Dec 3, 2026 | 32 hrs | Open |
 | P3 | Dec 4 to Mar 2, 2027 | 7 hrs | Open |
 
-Findings in the report are recorded as they stood on the assessment date of August 29, 2026. A finding closes when the evidence artifact named in the POA&M exists and has been verified, not when the work is done.
+Findings in the report are recorded as they stood on the assessment date of August 29, 2026, with P0 and P1 closures recorded on September 16, 2026. A finding closes when the evidence artifact named in the POA&M exists and has been verified, not when the work is done.
 
 ---
 
